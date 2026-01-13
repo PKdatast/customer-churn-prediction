@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Customer Churn Prediction</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    ChurnPredict
+</div>
+
+<div class="container">
+
+    <!-- Hero Section -->
+    <!-- Slides Section -->
+<div class="slides">
+
+    <div class="slide">
+        <h2>What really is Customer Churn?</h2>
+        <p>
+            Customer churn refers to customers who stop using a company’s product or service
+            during a specific time period. High churn indicates dissatisfaction or better
+            alternatives in the market.
+        </p>
+    </div>
+
+    <div class="slide">
+        <h2> Why is Churn Important?</h2>
+        <p>
+            Acquiring new customers costs 5–7 times more than retaining existing ones.
+            Even a small reduction in churn can significantly increase profits and
+            long-term growth.
+        </p>
+    </div>
+
+    <div class="slide">
+        <h2> How Our System help your Business</h2>
+        <p>
+            This platform predicts churn before customers leave, allowing businesses
+            to take proactive actions such as personalized offers, improved support,
+            and loyalty programs.
+        </p>
+    </div>
+
+</div>
+
+    <div class="hero">
+        <h1>Predict Customer Churn Before It Happens</h1>
+        <p>Use machine learning to identify customers at risk and take proactive retention actions.</p>
+    </div>
+
+    <!-- Prediction Card -->
+    <div class="card">
+        <form method="POST">
+
+            <div class="form-grid">
+
+                <div>
+                    <label>Gender</label>
+                    <select name="gender" required>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Senior Citizen</label>
+                    <select name="SeniorCitizen" required>
+                        <option value="0">No</option>
+                        <option value="1">Yes</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Partner</label>
+                    <select name="Partner" required>
+                        <option value="Yes">Yes</option>
+                        <option value="No">No</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Dependents</label>
+                    <select name="Dependents" required>
+                        <option value="Yes">Yes</option>
+                        <option value="No">No</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Tenure (months)</label>
+                    <input type="number" name="tenure" required>
+                </div>
+
+                <div>
+                    <label>Phone Service</label>
+                    <select name="PhoneService" required>
+                        <option value="Yes">Yes</option>
+                        <option value="No">No</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Multiple Lines</label>
+                    <select name="MultipleLines" required>
+                        <option value="Yes">Yes</option>
+                        <option value="No">No</option>
+                        <option value="No phone service">No phone service</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Internet Service</label>
+                    <select name="InternetService" required>
+                        <option value="DSL">DSL</option>
+                        <option value="Fiber optic">Fiber optic</option>
+                        <option value="No">No</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Online Security</label>
+                    <select name="OnlineSecurity" required>
+                        <option value="Yes">Yes</option>
+                        <option value="No">No</option>
+                        <option value="No internet service">No internet service</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Online Backup</label>
+                    <select name="OnlineBackup" required>
+                        <option value="Yes">Yes</option>
+                        <option value="No">No</option>
+                        <option value="No internet service">No internet service</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Device Protection</label>
+                    <select name="DeviceProtection" required>
+                        <option value="Yes">Yes</option>
+                        <option value="No">No</option>
+                        <option value="No internet service">No internet service</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Tech Support</label>
+                    <select name="TechSupport" required>
+                        <option value="Yes">Yes</option>
+                        <option value="No">No</option>
+                        <option value="No internet service">No internet service</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Streaming TV</label>
+                    <select name="StreamingTV" required>
+                        <option value="Yes">Yes</option>
+                        <option value="No">No</option>
+                        <option value="No internet service">No internet service</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Streaming Movies</label>
+                    <select name="StreamingMovies" required>
+                        <option value="Yes">Yes</option>
+                        <option value="No">No</option>
+                        <option value="No internet service">No internet service</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Contract</label>
+                    <select name="Contract" required>
+                        <option value="Month-to-month">Month-to-month</option>
+                        <option value="One year">One year</option>
+                        <option value="Two year">Two year</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Paperless Billing</label>
+                    <select name="PaperlessBilling" required>
+                        <option value="Yes">Yes</option>
+                        <option value="No">No</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Payment Method</label>
+                    <select name="PaymentMethod" required>
+                        <option value="Electronic check">Electronic check</option>
+                        <option value="Mailed check">Mailed check</option>
+                        <option value="Bank transfer (automatic)">Bank transfer (automatic)</option>
+                        <option value="Credit card (automatic)">Credit card (automatic)</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Monthly Charges</label>
+                    <input type="number" step="0.01" name="MonthlyCharges" required>
+                </div>
+
+                <div>
+                    <label>Total Charges</label>
+                    <input type="number" step="0.01" name="TotalCharges" required>
+                </div>
+
+            </div>
+
+            <button type="submit">Predict Churn</button>
+        </form>
+
+        {% if prediction %}
+            <div class="result {{ 'danger' if 'CHURN' in prediction else 'success' }}">
+                <h2>{{ prediction }}</h2>
+
+                {% if probability %}
+                    <p>Churn Probability: <strong>{{ probability }}</strong></p>
+
+                    <div class="progress">
+                        <div class="progress-bar" style="width: {{ probability }};"></div>
+                    </div>
+                {% endif %}
+            </div>
+        {% endif %}
+
+    </div>
+
+
+
+
+
+
+<div class="footer">
+    © 2026 Customer Churn Prediction System | Built by Prashant Kaje
+</div>
+</body>
+</html>
